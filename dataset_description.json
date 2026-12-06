@@ -1,0 +1,20 @@
+{
+  "Name": "CRYPTO and PROVIDE EEG Data_Infants and Children",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Wanze Xie"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.17632/xc9vr5s52g.1",
+      "URL": "https://data.mendeley.com/datasets/xc9vr5s52g/1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://data.mendeley.com/datasets/xc9vr5s52g/1"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

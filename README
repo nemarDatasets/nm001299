@@ -1,0 +1,42 @@
+# CRYPTO and PROVIDE EEG Data_Infants and Children
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: CRYPTO and PROVIDE EEG Data_Infants and Children. This deposit contains 226 participant(s); 226 EEG recording(s); task(s): baseline. Source record: https://data.mendeley.com/datasets/xc9vr5s52g/1.
+These are the EEG baseline data used in the study on the association between stunting and EEG brain functional connectivity in Bangladeshi children. Xie et al. (2019) Growth faltering is associated with altered brain functional connectivity and cognitive outcomes in urban Bangladeshi children exposed to early adversity. BMC Medicine. https://doi.org/10.1186/s12916-019-1431-5 The data are in BIDS M/EEG format. Data with an ID < 2000 were collected for a cohort of 36-month-old toddlers, and those with an ID > 2000 were collected for a cohort of 6-month-old infants. The children were watching screen savers for 2 minutes.
+
+This BIDS dataset contains 226 recordings (226 EEGLAB) from 226 subject labels, 7.7 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Wanze Xie. "CRYPTO and PROVIDE EEG Data_Infants and Children". https://data.mendeley.com/datasets/xc9vr5s52g/1. This deposit is a BIDS conversion of that release (EEGLAB signals rewritten as float32 BrainVision, see below).
+
+## Source
+Upstream record: CRYPTO and PROVIDE EEG Data_Infants and Children, https://doi.org/10.17632/xc9vr5s52g.1 (CC-BY-4.0), retrieved 2026-12-06.
+Participant count: the upstream record's description states no participant count (its other files or its paper may); the 226 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+
+## What was converted
+- Every EEG/physiological recording in EEGLAB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+
+- The source recordings were EEGLAB `.set` files (226 converted). NEMAR does not distribute MATLAB containers, so each was rewritten as BrainVision (`.vhdr/.vmrk/.eeg`, IEEE float32) with MNE-Python and pybv. Sample values agree with the source to float32 precision (largest relative difference 6.0e-08) and the 13781 event markers inside the recorded samples were preserved.
+
+## What was left out
+Files of the upstream record that are not recordings are not part of this deposit: 679 .tsv file(s); 227 .json file(s); 226 .set file(s); 2 .(no extension) file(s). See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with signal values preserved (EEGLAB sources to float32 precision). Sidecar sampling frequency: 500.0 Hz.
+
+## Licence and ethics status (2026-12-06)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- No ethics statement was found in the source record or its publication, so `EthicsApprovals` is not set for this dataset.
+
+## At a glance
+
+- 226 participant(s); 226 EEG recording(s); task(s): baseline; device (sidecar): Brain Products; sampling 500.0 Hz (signal values preserved, EEGLAB sources to float32 precision; details in Conversion above).
+
+## Ethics
+
+No ethics statement was found in the source record or its publication. `EthicsApprovals` is therefore not set in `dataset_description.json`.
