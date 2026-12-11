@@ -1,54 +1,14 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "CRYPTO and PROVIDE Baseline Infants and Children EEG Dataset",
+  "description": "Baseline resting-state EEG recordings from 226 Bangladeshi children, comprising a cohort of 36-month-old toddlers and a cohort of 6-month-old infants from the CRYPTO and PROVIDE studies. Children watched screen savers for 2 minutes while EEG was recorded at 500 Hz. The data were used to examine associations between growth faltering (stunting) and EEG functional connectivity and cognitive outcomes in children exposed to early adversity.",
+  "methods_description": "EEG was recorded with a Brain Products system at 500 Hz while children watched screen savers for 2 minutes. Original EEGLAB files were converted to BIDS with BrainVision float32 format using MNE-Python and pybv.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Wanze Xie": {}
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.17632/xc9vr5s52g.1",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001299",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001299",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.1186/s12916-019-1431-5",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "CRYPTO and PROVIDE Baseline Infants and Children EEG Dataset",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "6.43 GB (454 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".html",
-    ".json",
-    ".md",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "description": "Baseline resting EEG recordings from 226 Bangladeshi children, including 36-month-old toddlers and 6-month-old infants, collected in the CRYPTO and PROVIDE studies. Children watched screen savers for 2 minutes while EEG was recorded. The data were used to examine the association between stunting and EEG-derived functional brain connectivity, and are provided in BIDS format.",
-  "methods_description": "EEG was recorded at 500 Hz with a Brain Products system while children watched screen savers for 2 minutes. Original EEGLAB files were converted to BrainVision float32 format with MNE-Python and pybv, preserving event markers.",
   "keywords": [
     {
       "term": "EEG"
@@ -72,5 +32,45 @@
       "term": "Bangladesh"
     }
   ],
-  "source_hash": "94c1c6ee94a509fdb78636b3f6f73f91c3c2d78d9b086516e34830e10b47a974"
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/xc9vr5s52g.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001299",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001299",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1186/s12916-019-1431-5",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "6.43 GB (454 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "de2690cc9e14008f329c3ab72f7e0b5be29bb2a8085dd4729a6d962af54d9551"
 }
