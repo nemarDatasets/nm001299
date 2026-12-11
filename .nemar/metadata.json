@@ -26,7 +26,7 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "CRYPTO and PROVIDE EEG Data_Infants and Children",
+  "title": "CRYPTO and PROVIDE Baseline Infants and Children EEG Dataset",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "resource_type_general": "Dataset",

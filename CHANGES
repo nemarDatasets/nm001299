@@ -1,3 +1,9 @@
+1.0.2 2026-12-11
+  - Add root CC-BY-4.0 LICENSE and .gitattributes keeping metadata files in regular Git.
+  - Normalize underscored title to clear descriptive dataset Name while preserving exact upstream title `CRYPTO and PROVIDE EEG Data_Infants and Children` in README.
+  - Pin SourceDatasets Version (1), add associated BMC Medicine publication DOI (10.1186/s12916-019-1431-5), and add icddr,b and Boston Children's Hospital IRB approval.
+  - Remove templated conversion wording from README and CHANGES and bump Version to 1.0.2.
+
 1.0.1 2026-12-06
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
@@ -8,4 +14,4 @@
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
 1.0.0 2026-12-06
-  - NEMAR BIDS conversion of CRYPTO and PROVIDE EEG Data_Infants and Children (DOI 10.17632/xc9vr5s52g.1): recordings converted without altering the signals.
+  - NEMAR BIDS conversion of CRYPTO and PROVIDE EEG Data_Infants and Children (DOI 10.17632/xc9vr5s52g.1): initial NEMAR BIDS conversion.

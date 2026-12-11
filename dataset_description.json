@@ -1,5 +1,5 @@
 {
-  "Name": "CRYPTO and PROVIDE EEG Data_Infants and Children",
+  "Name": "CRYPTO and PROVIDE Baseline Infants and Children EEG Dataset",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -9,12 +9,17 @@
   "SourceDatasets": [
     {
       "DOI": "10.17632/xc9vr5s52g.1",
-      "URL": "https://data.mendeley.com/datasets/xc9vr5s52g/1"
+      "URL": "https://data.mendeley.com/datasets/xc9vr5s52g/1",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
+    "https://doi.org/10.1186/s12916-019-1431-5",
     "https://data.mendeley.com/datasets/xc9vr5s52g/1"
   ],
-  "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "Ethical approval for this study was obtained from the research review and ethics review committees at the International Centre for Diarrheal Disease Research, Bangladesh (icddr,b) and Institutional Review Boards at Boston Children's Hospital and was in accordance with local guidelines and regulations. Written informed consent was collected from the parents of the children who participated in the study."
+  ]
 }
