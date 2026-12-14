@@ -1,4 +1,5 @@
 1.0.3 2026-12-14
+  - Store all BrainVision text headers in regular Git and distinguish converted source containers from non-recording metadata in the inventory.
   - Store the QC HTML report in regular Git; synchronize report title and recording paths without rerunning or changing QC values.
   - Address the December 14 title denial: restore the exact registered source title in dataset_description.json and catalog metadata; keep conversion scope prominent in README and catalog description.
   - Distinguish the 226 deposited recordings from the paper’s 210 analyzed participants; identify EGI Net Amps 300 as the acquisition hardware rather than the BrainVision output-format vendor.

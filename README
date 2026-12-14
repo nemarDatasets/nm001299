@@ -25,7 +25,7 @@ Participant scope: this conversion includes the 226 recordings deposited in the 
 - The source recordings were EEGLAB `.set` files (226 converted). NEMAR does not distribute MATLAB containers, so each was rewritten as BrainVision (`.vhdr/.vmrk/.eeg`, IEEE float32) with MNE-Python and pybv. Sample values agree with the source to float32 precision (largest relative difference 6.0e-08) and the 13781 event markers inside the recorded samples were preserved.
 
 ## What was left out
-Files of the upstream record that are not recordings are not part of this deposit: 679 .tsv file(s); 227 .json file(s); 226 .set file(s); 2 .(no extension) file(s). See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+Original source containers and metadata are not redistributed as source files after conversion: 679 .tsv file(s); 227 .json file(s); 226 .set file(s); 2 .(no extension) file(s). See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
 
 ## Conversion
 
