@@ -1,4 +1,5 @@
 1.0.3 2026-12-14
+  - Record the upstream 1–50 Hz eighth-order Butterworth filter in all EEG sidecars; verified in every original deposited EEGLAB history.
   - Identify deposited EEG as a derivative using the original cached EEGLAB processing history (1–50 Hz eighth-order Butterworth filtering); no signal samples changed.
   - Store all BrainVision text headers in regular Git and distinguish converted source containers from non-recording metadata in the inventory.
   - Store the QC HTML report in regular Git; synchronize report title and recording paths without rerunning or changing QC values.

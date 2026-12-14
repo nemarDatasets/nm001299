@@ -3,7 +3,13 @@
   "Manufacturer": "Electrical Geodesics Inc.",
   "PowerLineFrequency": "n/a",
   "SamplingFrequency": 500.0,
-  "SoftwareFilters": "n/a",
+  "SoftwareFilters": {
+    "Butterworth band-pass": {
+      "HighpassCutoffHz": 1,
+      "LowpassCutoffHz": 50,
+      "Order": 8
+    }
+  },
   "RecordingDuration": 86.602,
   "RecordingType": "continuous",
   "EEGReference": "n/a",
