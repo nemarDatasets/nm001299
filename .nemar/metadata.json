@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "CRYPTO and PROVIDE EEG Data_Infants and Children",
-  "description": "Baseline resting-state EEG recorded from infants (6 months) and toddlers (36 months) in the CRYPTO and PROVIDE cohorts in urban Bangladesh. Children watched screen savers for 2 minutes while high-density EEG was acquired. The data were used to examine associations between growth faltering (stunting), EEG functional connectivity, and cognitive outcomes in children exposed to early adversity. This BIDS version contains 226 recordings converted from EEGLAB to BrainVision format.",
-  "methods_description": "EEG was recorded with an Electrical Geodesics Inc. Net Amps 300 system at 500 Hz while children watched screen savers for 2 minutes. Original EEGLAB files were converted to BrainVision float32 format with MNE-Python and pybv, preserving event markers.",
+  "description": "Baseline EEG recordings from infants (6 months) and toddlers (36 months) in the CRYPTO and PROVIDE cohorts in urban Bangladesh, collected while children watched screen savers for 2 minutes. The data were used to study the association between stunting (growth faltering) and EEG functional connectivity in children exposed to early adversity. This BIDS version contains 226 recordings converted from EEGLAB to BrainVision format.",
+  "methods_description": "EEG was recorded with an Electrical Geodesics Inc. Net Amps 300 system at 500 Hz while children watched screen savers for 2 minutes. Original EEGLAB files were converted to BrainVision float32 format using MNE-Python and pybv, preserving signal values and event markers.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,13 +14,13 @@
       "term": "EEG"
     },
     {
+      "term": "functional connectivity"
+    },
+    {
       "term": "infants"
     },
     {
       "term": "child development"
-    },
-    {
-      "term": "functional connectivity"
     },
     {
       "term": "stunting"
@@ -72,5 +72,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "5f5b7fd8f3c34fffcc37cdcbf194f63ae781113161b11a64a1dc550c2b1b86c5"
+  "source_hash": "4955c91f61c6525c7643e3da376133ebe28bcaea4c0f7c9807284f12c5e8bf49"
 }
