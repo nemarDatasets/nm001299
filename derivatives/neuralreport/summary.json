@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-06T15:42:21+00:00",
   "dataset_id": "bids",
-  "dataset_title": "CRYPTO and PROVIDE Baseline Infants and Children EEG Dataset",
+  "dataset_title": "CRYPTO and PROVIDE EEG Data_Infants and Children",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",

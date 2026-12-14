@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `CRYPTO and PROVIDE Baseline Infants and Children EEG Dataset`.
+Automated signal quality and feasibility summary for `CRYPTO and PROVIDE EEG Data_Infants and Children`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG
