@@ -31,5 +31,6 @@
       "Name": "MNE-Python and pybv",
       "Description": "Converted deposited EEGLAB signals to float32 BrainVision without additional filtering or resampling."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001299"
 }
