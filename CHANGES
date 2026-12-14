@@ -1,5 +1,6 @@
 1.0.3 2026-12-14
   - Address the December 14 title denial: restore the exact registered source title in dataset_description.json and catalog metadata; keep conversion scope prominent in README and catalog description.
+  - Distinguish the 226 deposited recordings from the paper’s 210 analyzed participants; identify EGI Net Amps 300 as the acquisition hardware rather than the BrainVision output-format vendor.
   - Correct the deposited format inventory to BrainVision and restore the character-exact source-paper ethics approval quotation.
 
 1.0.2 2026-12-11

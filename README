@@ -17,7 +17,7 @@ Wanze Xie. "CRYPTO and PROVIDE EEG Data_Infants and Children". https://data.mend
 ## Source
 Upstream record: CRYPTO and PROVIDE EEG Data_Infants and Children, https://doi.org/10.17632/xc9vr5s52g.1 (version 1, CC-BY-4.0)
 Associated publication: https://doi.org/10.1186/s12916-019-1431-5, retrieved 2026-12-06.
-Participant count: the upstream record's description states no participant count (its other files or its paper may); the 226 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+Participant scope: this conversion includes the 226 recordings deposited in the pinned source. The paper reports 260 initially recruited children and a final analysis sample of 210 (92 infants and 118 toddlers), after exclusions for missing measurements and insufficient clean EEG. Deposited recording count and analyzed participant count therefore differ; this conversion does not infer which individual recordings belong to the final analysis sample.
 
 ## What was converted
 - Every EEG/physiological recording in EEGLAB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
@@ -38,7 +38,7 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with signal value
 
 ## At a glance
 
-- 226 participant(s); 226 EEG recording(s); task(s): baseline; device (sidecar): Brain Products; sampling 500.0 Hz (signal values preserved, EEGLAB sources to float32 precision; details in Conversion above).
+- 226 participant(s); 226 EEG recording(s); task(s): baseline; device (sidecar): Electrical Geodesics Inc., Net Amps 300; sampling 500.0 Hz (signal values preserved, EEGLAB sources to float32 precision; details in Conversion above).
 
 ## Ethics
 
