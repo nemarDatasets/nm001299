@@ -2,19 +2,16 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "CRYPTO and PROVIDE EEG Data_Infants and Children",
-  "description": "Preprocessed baseline EEG from infants and toddlers in the CRYPTO and PROVIDE cohorts in Bangladesh. This derivative contains 226 recordings from pinned Mendeley version 1, converted from EEGLAB to BrainVision; source history documents 1–50 Hz eighth-order Butterworth filtering before deposit. Both acquisition and deposited sampling rates are 500 Hz. The paper’s final analysis subset differs from this deposited recording set.",
-  "methods_description": "EEG was recorded with an Electrical Geodesics Inc. Net Amps 300 system at 500 Hz while children watched screen savers for 2 minutes. Original EEGLAB files were converted to BrainVision float32 format using MNE-Python and pybv, preserving signal values and event markers.",
+  "description": "Preprocessed baseline EEG recordings from the CRYPTO and PROVIDE cohorts of Bangladeshi infants (6 months) and toddlers (36 months), recorded while children watched screen savers for 2 minutes. The data were used to study the association between growth faltering (stunting) and EEG functional connectivity. This BIDS derivative converts the original EEGLAB files from the Mendeley deposit to BrainVision format, with 226 recordings in total.",
+  "methods_description": "EEG was acquired at 500 Hz with an EGI Net Amps 300 system while children watched screen savers for 2 minutes. The upstream data were band-pass filtered at 1-50 Hz with an eighth-order Butterworth filter in EEGLAB/ERPLAB. They were then converted to float32 BrainVision format with MNE-Python and pybv, without additional filtering or resampling.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Wanze Xie": {}
   },
   "keywords": [
     {
       "term": "EEG"
-    },
-    {
-      "term": "functional connectivity"
     },
     {
       "term": "infants"
@@ -24,6 +21,9 @@
     },
     {
       "term": "stunting"
+    },
+    {
+      "term": "functional connectivity"
     },
     {
       "term": "early adversity"
@@ -72,5 +72,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "4955c91f61c6525c7643e3da376133ebe28bcaea4c0f7c9807284f12c5e8bf49"
+  "source_hash": "687a1adc411976aec185b91f2326c7df22bcb37e130edb1dfa378f3e9552cfaf"
 }
