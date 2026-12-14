@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "CRYPTO and PROVIDE EEG Data_Infants and Children",
-  "description": "Baseline resting-state EEG recorded from infants (6 months) and toddlers (36 months) in the CRYPTO and PROVIDE cohorts in urban Bangladesh. Children watched screen savers for 2 minutes while high-density EEG was acquired. The data were used to examine associations between growth faltering (stunting), EEG functional connectivity, and cognitive outcomes in children exposed to early adversity. This BIDS version contains 226 recordings converted from EEGLAB to BrainVision format.",
+  "description": "Preprocessed baseline EEG from infants and toddlers in the CRYPTO and PROVIDE cohorts in Bangladesh. This derivative contains 226 recordings from pinned Mendeley version 1, converted from EEGLAB to BrainVision; source history documents 1–50 Hz eighth-order Butterworth filtering before deposit. Both acquisition and deposited sampling rates are 500 Hz. The paper’s final analysis subset differs from this deposited recording set.",
   "methods_description": "EEG was recorded with an Electrical Geodesics Inc. Net Amps 300 system at 500 Hz while children watched screen savers for 2 minutes. Original EEGLAB files were converted to BrainVision float32 format with MNE-Python and pybv, preserving event markers.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",

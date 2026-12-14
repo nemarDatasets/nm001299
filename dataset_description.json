@@ -1,7 +1,7 @@
 {
   "Name": "CRYPTO and PROVIDE EEG Data_Infants and Children",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
     "Wanze Xie"
@@ -21,5 +21,15 @@
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "EthicsApprovals": [
     "Ethical approval for the study was obtained from research review and ethics review committees at the International Centre for Diarrheal Disease Research, Bangladesh, and Institutional Review Boards at Boston Children’s Hospital and was in accordance with local guidelines and regulations."
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "EEGLAB/ERPLAB",
+      "Description": "Upstream EEGLAB history records pop_basicfilter band-pass filtering at 1–50 Hz with an eighth-order Butterworth filter before deposit; software version is not recorded here."
+    },
+    {
+      "Name": "MNE-Python and pybv",
+      "Description": "Converted deposited EEGLAB signals to float32 BrainVision without additional filtering or resampling."
+    }
   ]
 }
