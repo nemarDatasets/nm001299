@@ -1,8 +1,8 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "CRYPTO and PROVIDE Baseline Infants and Children EEG Dataset",
-  "description": "Baseline resting-state EEG recordings from 226 Bangladeshi children, comprising a cohort of 36-month-old toddlers and a cohort of 6-month-old infants from the CRYPTO and PROVIDE studies. Children watched screen savers for 2 minutes while EEG was recorded at 500 Hz. The data were used to examine associations between growth faltering (stunting) and EEG functional connectivity and cognitive outcomes in children exposed to early adversity.",
+  "title": "CRYPTO and PROVIDE EEG Data_Infants and Children",
+  "description": "Baseline EEG from the CRYPTO and PROVIDE cohorts of infants and children, converted from EEGLAB to BrainVision. Baseline resting-state EEG recordings from 226 Bangladeshi children, comprising a cohort of 36-month-old toddlers and a cohort of 6-month-old infants from the CRYPTO and PROVIDE studies. Children watched screen savers for 2 minutes while EEG was recorded at 500 Hz. The data were used to examine associations between growth faltering (stunting) and EEG functional connectivity and cognitive outcomes in children exposed to early adversity.",
   "methods_description": "EEG was recorded with a Brain Products system at 500 Hz while children watched screen savers for 2 minutes. Original EEGLAB files were converted to BIDS with BrainVision float32 format using MNE-Python and pybv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",

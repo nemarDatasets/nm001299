@@ -1,3 +1,7 @@
+1.0.3 2026-12-14
+  - Address the December 14 title denial: restore the exact registered source title in dataset_description.json and catalog metadata; keep conversion scope prominent in README and catalog description.
+  - Correct the deposited format inventory to BrainVision and restore the character-exact source-paper ethics approval quotation.
+
 1.0.2 2026-12-11
   - Add root CC-BY-4.0 LICENSE and .gitattributes keeping metadata files in regular Git.
   - Normalize underscored title to clear descriptive dataset Name while preserving exact upstream title `CRYPTO and PROVIDE EEG Data_Infants and Children` in README.

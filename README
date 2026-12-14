@@ -1,11 +1,13 @@
-# CRYPTO and PROVIDE Baseline Infants and Children EEG Dataset
+# CRYPTO and PROVIDE EEG Data_Infants and Children
+
+Baseline EEG from the CRYPTO and PROVIDE cohorts of infants and children, converted from EEGLAB to BrainVision.
 
 ## What this dataset is
 
 BIDS (raw) EEG dataset converted from upstream Mendeley deposit `CRYPTO and PROVIDE EEG Data_Infants and Children`. This deposit contains 226 participant(s); 226 EEG recording(s); task(s): baseline. Source record: https://data.mendeley.com/datasets/xc9vr5s52g/1.
 These are the EEG baseline data used in the study on the association between stunting and EEG brain functional connectivity in Bangladeshi children. Xie et al. (2019) Growth faltering is associated with altered brain functional connectivity and cognitive outcomes in urban Bangladeshi children exposed to early adversity. BMC Medicine. https://doi.org/10.1186/s12916-019-1431-5 The data are in BIDS M/EEG format. Data with an ID < 2000 were collected for a cohort of 36-month-old toddlers, and those with an ID > 2000 were collected for a cohort of 6-month-old infants. The children were watching screen savers for 2 minutes.
 
-This BIDS dataset contains 226 recordings (226 EEGLAB) from 226 subject labels, 7.7 h of data in total (measured from the file headers).
+This BIDS dataset contains 226 BrainVision recordings (converted from 226 upstream EEGLAB files) from 226 subject labels, 7.7 h of data in total (measured from the file headers).
 
 
 ## Citation and contact
@@ -32,7 +34,7 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with signal value
 ## Licence and ethics status (2026-12-06)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json (from Xie et al., BMC Medicine 2019, doi:10.1186/s12916-019-1431-5): Ethical approval obtained from icddr,b research/ethics review committees and Boston Children's Hospital Institutional Review Boards; parental written informed consent collected.
+- Ethics approval recorded verbatim in dataset_description.json from Xie et al., BMC Medicine 2019, doi:10.1186/s12916-019-1431-5: Ethical approval for the study was obtained from research review and ethics review committees at the International Centre for Diarrheal Disease Research, Bangladesh, and Institutional Review Boards at Boston Children’s Hospital and was in accordance with local guidelines and regulations.
 
 ## At a glance
 
@@ -40,4 +42,6 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with signal value
 
 ## Ethics
 
-From Xie et al. (2019, BMC Medicine, doi:10.1186/s12916-019-1431-5): Ethical approval for this study was obtained from the research review and ethics review committees at the International Centre for Diarrheal Disease Research, Bangladesh (icddr,b) and Institutional Review Boards at Boston Children's Hospital, with written informed consent from participants' parents.
+Verbatim from Xie et al. (2019, BMC Medicine, doi:10.1186/s12916-019-1431-5):
+
+> Ethical approval for the study was obtained from research review and ethics review committees at the International Centre for Diarrheal Disease Research, Bangladesh, and Institutional Review Boards at Boston Children’s Hospital and was in accordance with local guidelines and regulations.
