@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "CRYPTO and PROVIDE EEG Data_Infants and Children",
-  "description": "Preprocessed baseline EEG recordings from the CRYPTO and PROVIDE cohorts of Bangladeshi infants (6 months) and toddlers (36 months), recorded while children watched screen savers for 2 minutes. The data were used to study the association between growth faltering (stunting) and EEG functional connectivity. This BIDS derivative converts the original EEGLAB files from the Mendeley deposit to BrainVision format, with 226 recordings in total.",
-  "methods_description": "EEG was acquired at 500 Hz with an EGI Net Amps 300 system while children watched screen savers for 2 minutes. The upstream data were band-pass filtered at 1-50 Hz with an eighth-order Butterworth filter in EEGLAB/ERPLAB. They were then converted to float32 BrainVision format with MNE-Python and pybv, without additional filtering or resampling.",
+  "description": "Preprocessed baseline EEG recordings from the CRYPTO and PROVIDE cohorts of Bangladeshi infants (6 months) and toddlers (36 months), recorded while the children watched screen savers for 2 minutes. The data were used to study the association between growth faltering (stunting) and EEG functional connectivity. This BIDS derivative converts the original EEGLAB files to BrainVision format and contains 226 recordings acquired with an EGI Net Amps 300 system at 500 Hz.",
+  "methods_description": "EEG was acquired at 500 Hz with an Electrical Geodesics Net Amps 300 system while children watched screen savers for 2 minutes. Upstream preprocessing used EEGLAB/ERPLAB with an 8th-order Butterworth band-pass filter at 1-50 Hz. Files were then converted from EEGLAB to float32 BrainVision using MNE-Python and pybv, with no additional filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -14,13 +14,16 @@
       "term": "EEG"
     },
     {
-      "term": "infants"
+      "term": "Infant",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007223"
     },
     {
       "term": "child development"
     },
     {
-      "term": "stunting"
+      "term": "growth faltering"
     },
     {
       "term": "functional connectivity"
@@ -72,5 +75,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "687a1adc411976aec185b91f2326c7df22bcb37e130edb1dfa378f3e9552cfaf"
+  "source_hash": "0512965a7e8da6eca9e527524b99199a92d8bd76f93c13c65e788154ddb1a74b"
 }
